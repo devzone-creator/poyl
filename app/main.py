@@ -18,3 +18,6 @@ def get_users():
         {"id": 5,"name": "Eve"}
     ]
 
+@app.post("/users")
+def create_user():
+    return {"id": 2, "name": "Bob"}
